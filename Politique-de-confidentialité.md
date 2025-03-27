@@ -84,10 +84,8 @@ Nos services ne sont pas destinés aux personnes de moins de 18 ans. Si vous êt
 
 Si vous avez des questions ou des préoccupations concernant cette politique de confidentialité, veuillez nous contacter à:
 
-- E-mail: privacy@cmfi-account-routine.com
-- Adresse postale: CMFI ACCOUNT ROUTINE, 123 rue de la Finance, 75008 Paris, France
-- Téléphone: +33 1 23 45 67 89
+- E-mail: ttonyramses@gmail.com
 
 ## Date d'entrée en vigueur
 
-Cette politique de confidentialité est en vigueur à partir du 27 mars 2025.
+Cette politique de confidentialité est en vigueur à partir du 27 mars 2021.
